@@ -1,4 +1,4 @@
-Thuốc chữa huyết áp, thuốc điều hoà huyết áp, thuốc phòng huyết áp vv… đang được rất nhiều người nhà bệnh nhân, bệnh nhân bị huyết áp tìm kiếm. Hôm nay Nam Dược Gia Truyền xin được chia sẻ đánh giá về thuốc chữa huyết áp của lương y Quý Thanh – An Cung Trúc Hoàn. Đây là bài đánh giá cơ bản theo cá nhân của người bệnh, vì vậy trước khi sử dụng quý vị nên hỏi ý kiến người chuyên môn.
+[Thuốc chữa huyết áp](https://namduocgiatruyen.com/huyet-ap-danh-gia-ve-thuoc-dieu-hoa-huyet-ap-cua-quy-thanh.html), thuốc điều hoà huyết áp, thuốc phòng huyết áp vv… đang được rất nhiều người nhà bệnh nhân, bệnh nhân bị huyết áp tìm kiếm. Hôm nay Nam Dược Gia Truyền xin được chia sẻ đánh giá về thuốc chữa huyết áp của lương y Quý Thanh – An Cung Trúc Hoàn. Đây là bài đánh giá cơ bản theo cá nhân của người bệnh, vì vậy trước khi sử dụng quý vị nên hỏi ý kiến người chuyên môn.
 
 ## Tình trạng trước khi dùng An Cung Trúc Hoàn?
 Tình trạng ban đầu của người bệnh huyết áp như sau: huyết áp thường nằm ở mức 160-170mgh, bệnh tình kéo dài nhiều năm không có chuyển biến tích cực. Bác Duyên đã chấp nhận sống chung với căn bệnh và thuốc hạ áp mà bệnh viện cung cấp nhiều năm qua.
