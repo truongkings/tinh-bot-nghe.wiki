@@ -24,17 +24,17 @@ Với những lý luận trên, chắc quý vị và a Trọng cũng đã tin t�
 
 Liquid nano curcumin
 Phó Thủ tướng Vũ Đức Đam thăm gian hàng của OIC tại triển lãm Techfest 2016. (Ảnh do nhân vật cung cấp)
-Thành phần Nano Curcumin OIC?
+## Thành phần Nano Curcumin OIC?
 Trong mỗi 100 gram của sản phẩm chứa: Nano Curcumin (<39nm): 11.2%. Phụ liệu vừa đủ: 85.8% Ethanol 99.7%, Propyethylen Glycol 400/600/800 (PEG), Lycithin, Tween 80, Nước cất 2 lần.
 
-Công dụng Nano curcumin?
+## Công dụng Nano curcumin?
 Công dụng của Nano curcumin có lẽ ai cũng biết. Nhưng mỗi đơn vị khi đăng ký sẽ có những công dụng chuẩn khác nhau theo đơn vị cung cấp. Nhưng nhìn chung Nano Curcumin OIC vẫn mang bản sắc chính của chúng như: Hỗ trợ chống oxy hóa, bảo vệ và làm lành các tổn thương niêm mạc dạ dày. Hỗ trợ phục hồi sức khỏe cho phụ nữ sau sinh. Hỗ trợ bảo vệ tăng cường chức năng gan mật. Hỗ trợ tăng cường miễn dịch. Hỗ trợ các vết thương nhanh liền sẹo, làm mờ các vết thâm nám.
 
 Ngoài những công dụng chính được đăng ký ra thì Nano Curcumin còn hỗ trợ rất tốt các chứng bệnh liên quan đến tê thấp, xương khớp, tim mạch vv…
 
 Bằng sáng chế độc quyền Nano Curcumin OIC New
 Bằng sáng chế độc quyền Nano Curcumin OIC New
-Đối tượng sử dụng?
+## Đối tượng sử dụng?
 Đối tượng sử dụng đã được kiểm chứng qua thời gian sử dụng, và qua các công trình nghiên cứu ở nước ngoài và OIC. Hiện nay những người trong nhóm sau có thể sử dụng được Nano Curcumin:
 
 Người bệnh viêm loét dạ dày, hành tá tràng cấp và mãn tính.
@@ -46,19 +46,19 @@ Người đang và sau điều trị bằng hóa chất hay xạ trị.
 Người trong quá trình phục hồi sau mổ, sau chấn thương.
 Trước khi sử dụng quý vị cần lưu ý: Không dùng Liquid Nano Curcumin OIC cho phụ nữ có thai và không dùng quá liều lượng cho phép. Bảo quản sản phẩm nơi khô mát, tránh ánh sáng, mặt trời.
 
-Chống chỉ đinh?
+## Chống chỉ đinh?
 Không dùng cho trẻ em dưới 6 tuổi. Trẻ em từ 7 đến 15 tuổi: ngày uống 2 lần sau bữa ăn, mỗi lần 0,5ml. Từ 16 tuổi trở lên: Ngày uống 2 lần sau bữa ăn, mỗi lần 1ml.
 Đối với người đang trong quá trình điều trị bệnh, uống tăng liều gấp đôi bình thường. Có thể bôi lên da mặt để làm đẹp da hoặc bôi lên sẹo để làm mờ sẹo và các vết rạn da.
 
 liquid-nano-curcumin-co-cong-dung-gi-mua-o-dau-tot-nhat-1
 Liquid Nano Curcumin của OIC tan 99%, hấp thụ tốt vào tế bào, giúp tác dụng nhanh hơn!
-Quy cách đóng gói?
+## Quy cách đóng gói?
 Nhà sản xuất: Công ty Cổ phần Công nghệ mới Nhật Hải (OIC)
 Xuất xứ: Việt Nam
 Giấy phép: 4238/ATTP-PC
 Quy cách: Chai 50ml dạng dung dịch.
 
-Sự khác biệt giữa Nano Curcumin OIC với sản phẩm khác?
+## Sự khác biệt giữa Nano Curcumin OIC với sản phẩm khác?
 Thứ 1, Hàm lượng curcumin trong hạt nano của OIC cao >= 11.2%, trong khi đó các sản phẩm khác thường chỉ đạt <10 %.
 
 Thứ 2, kích thước hạt nano ổn định, nằm trong khoảng 30-60 nm nên có thể thâm dễ dàng qua màng tế bào để phát huy hiệu quả.
